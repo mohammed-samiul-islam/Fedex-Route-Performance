@@ -44,7 +44,7 @@ The main script, `main.py`, reads a CSV file of shipment records, aggregates per
 ## Project Structure
 
 - `main.py` – main analysis and visualization script.
-- `fedex.csv` – **large source data file (not included in the GitHub repo)**.
+- `fedex.csv` – **large source data file (zip format)**.
 - `README.md` – project documentation (this file).
 
 > **Note:** Because `fedex.csv` is large (over 200 MB), it is not pushed to GitHub. You should keep it locally or in external storage and reference it from there.
